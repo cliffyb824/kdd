@@ -1,0 +1,11 @@
+# 虚拟环境
+.venv/
+
+# 大文件（模型+数据）
+*.pth
+*.parquet
+*.csv
+*.zip
+
+# 缓存
+__pycache__/
